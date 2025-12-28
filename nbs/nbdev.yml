@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "trm"
+  site-url: "https://numb3r33.github.io/trm"
+  description: "Tiny Recursive Model"
+  repo-branch: main
+  repo-url: "https://github.com/numb3r33/trm"
